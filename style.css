@@ -1,0 +1,42 @@
+body{
+    width: 80%;
+    margin: auto;
+}
+
+header{
+    background-color: lightskyblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+main{
+    display: flex;
+    flex direction: row;
+   justify-content: center;
+}
+
+#sobremi, #habilidades, #hobbies{ 
+    padding: 20px;
+}
+
+#sobremi{
+    background: lightgreen;
+}
+
+#habilidades{ 
+    background: lightpink;
+    flex-basis: 70%;
+}
+#hobbies{
+    background: lightslategray;
+    flex-basis: 70%;
+}
+
+footer{ 
+     display: flex;
+      justify-content: center;
+       align-items: center;
+       background: lightgoldenrodyellow
+}
